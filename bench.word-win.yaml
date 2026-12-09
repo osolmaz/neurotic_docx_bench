@@ -1,0 +1,20 @@
+# Word for Windows oracle configuration for neurotic_docx_bench (convert_1000).
+#
+# Oracles: https://huggingface.co/datasets/osolmaz/neurotic_docx_bench-word-win
+# Word build: Microsoft 365 Apps 16.0.20527.20150 (x64, O365ProPlusRetail)
+# OS: Windows 25H2 build 26200.9457, active printer "Microsoft Print to PDF"
+# Export mode: ExportAsFixedFormat with all markup shown (Word's Save as PDF default)
+
+renderer: auto
+oracle_roots:
+  word: corpus/word-win/word
+  soffice: corpus/libreoffice
+word_pdf:
+  root: corpus/word-win/word
+  states:
+    - clean
+    - tracking_without_comments
+    - with_comments_clean
+    - with_comments_tracking
+scoring:
+  dpi: 144
