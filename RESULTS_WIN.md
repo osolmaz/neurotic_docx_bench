@@ -16,12 +16,12 @@ failed Word for Windows export deterministically across 2 attempts) using the un
 
 | Converter | Fonts | Converted | Failed / Timeout | Convert time | Overall Mean | Overall Median | `clean` (442) | `tracking_without_comments` (427) | `with_comments_clean` (26) | `with_comments_tracking` (89) |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **F-Office** (`main` pre-`v0.6.0`, `foffice convert --to pdf`, defaults) | Windows + Office (`--fonts`) | `984 / 984` | `0 / 0` | `46.3 s` (6 jobs) | **84.57** | **89.24** | **97.01** (med `98.93`) | **75.45** (med `78.70`) | **67.40** (med `78.58`) | **71.52** (med `75.56`) |
+| **[F-Office `v0.6.0`](https://github.com/osolmaz/f-office/releases/tag/v0.6.0)** (`foffice convert --to pdf`, defaults) | Windows + Office (`--fonts`) | `984 / 984` | `0 / 0` | `19.2 s` (14 jobs) | **84.65** | **89.44** | **97.18** (med `98.94`) | **75.48** (med `78.70`) | **67.40** (med `78.58`) | **71.52** (med `75.56`) |
 
-> **Snapshot note:** This preliminary F-Office row was measured on a pre-`v0.6.0` `main`
-> build (prior to comment-fill placement `#3497`, theme text-outline colors `#3498`, and
-> Thai/SEA fallback rows `#3499`). It will be updated once `v0.6.0` is tagged, alongside
-> additional converters run on the same Windows oracle set.
+## Other `v0.6.0` tracks (for reference)
+
+- **`bombs` (48 public hostile-input cases):** **97.9** CLI (`98.2` across all 55) and **97.9** MCP (`98.2` across all 55); only `S5` scores `0` because F-Office matches Word for Windows's `0.1 in` minimum page size.
+- **`redline_1000` (547 readable pairs, semantic accept/reject):** **0 refused**, `533` judged, **497 accept**, **498 reject**, **473 both hold** (matching Word's `478`).
 
 ## Reproducing
 
