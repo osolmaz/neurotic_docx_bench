@@ -16,6 +16,7 @@ against Word for Mac PDFs.
 - **Hugging Face dataset (public, ODC-By 1.0):**
   <https://huggingface.co/datasets/osolmaz/neurotic_docx_bench-word-win>
 - **SHA-pinned set manifest in this branch:** [`results/sets/convert_1000_win.csv`](../results/sets/convert_1000_win.csv)
+- **Word for Windows results table:** [`RESULTS_WIN.md`](../RESULTS_WIN.md)
 - **Word build:** Microsoft 365 Apps `16.0.20527.20150` (x64, `O365ProPlusRetail`)
 - **Operating system:** Windows 25H2 (build `26200.9457`), active printer `Microsoft Print to PDF`
 - **Export mode:** `ExportAsFixedFormat` with all markup shown (`export-2-markup`, matching Word's default Save as PDF)
